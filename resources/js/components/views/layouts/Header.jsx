@@ -48,7 +48,7 @@ export default function Header() {
             Home
           </Link>
         </li>
-        <li>
+        {/* <li>
           <Link
             to="/brands"
             style={{
@@ -80,6 +80,24 @@ export default function Header() {
             onMouseLeave={(e) => (e.target.style.backgroundColor = "transparent")}
           >
             Lists
+          </Link>
+        </li> */}
+
+        <li>
+          <Link
+            to="/samples"
+            style={{
+              color: "#fff",
+              textDecoration: "none",
+              fontSize: 16,
+              padding: "8px 12px",
+              borderRadius: 4,
+              transition: "background-color 0.3s",
+            }}
+            onMouseEnter={(e) => (e.target.style.backgroundColor = "rgba(255, 255, 255, 0.1)")}
+            onMouseLeave={(e) => (e.target.style.backgroundColor = "transparent")}
+          >
+            Samples
           </Link>
         </li>
       </ul>

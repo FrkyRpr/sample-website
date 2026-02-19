@@ -9,6 +9,7 @@ import PageHome from "../views/public/PageHome/PageHome";
 import Games from "../views/public/Games/Games";
 import PriceList from "../views/private/PriceList/PriceList";
 import PageBrands from "../views/private/PageBrands/PageBrands";
+import SampleController from "../views/private/PageSample/PageSample";
 
 export default function Routers() {
   return (
@@ -17,6 +18,7 @@ export default function Routers() {
         <Route path="/" element={<PageHome />} />
         <Route path="/lists" element={<PriceList />} />
         <Route path="/brands" element={<PageBrands />} />
+        <Route path="/samples" element={<SampleController />} />
         {/* <Route path="/about" element={<PageAbout />} />
         <Route path="/contactus" element={<PageContact />} />
         <Route path="/games" element={<Games />} />
