@@ -79,7 +79,7 @@ export default function Header() {
             onMouseEnter={(e) => (e.target.style.backgroundColor = "rgba(255, 255, 255, 0.1)")}
             onMouseLeave={(e) => (e.target.style.backgroundColor = "transparent")}
           >
-            Lists
+            Listss
           </Link>
         </li>
 
