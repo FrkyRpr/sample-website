@@ -48,7 +48,7 @@ export default function Header() {
             Home
           </Link>
         </li>
-        <li>
+        {/* <li>
           <Link
             to="/brands"
             style={{
@@ -64,8 +64,8 @@ export default function Header() {
           >
             Brands
           </Link>
-        </li>
-        {/* <li>
+        </li> */}
+        <li>
           <Link
             to="/lists"
             style={{
@@ -81,7 +81,7 @@ export default function Header() {
           >
             Lists
           </Link>
-        </li> */}
+        </li>
 
         <li>
           <Link
